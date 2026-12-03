@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kristofferpeders-sketch/token-safety-mcp",
   "title": "Token Safety (Base)",
-  "description": "Paid x402 MCP for Base ERC-20 safety. token_verdict and token_risk are basic heuristics. No free calls.",
+  "description": "Paid x402 MCP for Base token safety. verdict and risk are basic heuristics. No free calls.",
   "version": "1.0.0",
   "websiteUrl": "https://kristofferpeders-sketch.github.io/x402-agent-tools/",
   "remotes": [
