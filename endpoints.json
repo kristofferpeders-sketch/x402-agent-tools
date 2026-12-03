@@ -1,0 +1,249 @@
+[
+ {
+  "id": "rug-check",
+  "name": "Rug-pull check",
+  "url": "https://rug-check.restockalarm.workers.dev/v1/rug",
+  "amount": "20000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "address": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+  }
+ },
+ {
+  "id": "momentum-score",
+  "name": "Token momentum score",
+  "url": "https://momentum-score.restockalarm.workers.dev/v1/momentum",
+  "amount": "20000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "address": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+  }
+ },
+ {
+  "id": "wallet-balance",
+  "name": "Wallet balance (Base)",
+  "url": "https://bal-check.restockalarm.workers.dev/v1/balance",
+  "amount": "3000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "address": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430"
+  }
+ },
+ {
+  "id": "defi-protocol-risk",
+  "name": "DeFi protocol risk",
+  "url": "https://defi-protocol-tvl.restockalarm.workers.dev/v1/defi-protocol-risk",
+  "amount": "50000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "protocol": "aave"
+  }
+ },
+ {
+  "id": "gas-now",
+  "name": "Gas price now",
+  "url": "https://defi-protocol-tvl.restockalarm.workers.dev/v1/gas-now",
+  "amount": "5000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "chain": "all"
+  }
+ },
+ {
+  "id": "chain-tvl-rank",
+  "name": "Chain TVL ranking",
+  "url": "https://defi-protocol-tvl.restockalarm.workers.dev/v1/chain-tvl-rank",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "limit": 15
+  }
+ },
+ {
+  "id": "email-spoofing-audit",
+  "name": "Email spoofing audit (SPF/DMARC/MX)",
+  "url": "https://dns-email-security.restockalarm.workers.dev/v1/audit",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "domain": "cloudflare.com"
+  }
+ },
+ {
+  "id": "dns-propagation",
+  "name": "DNS propagation",
+  "url": "https://dns-email-security.restockalarm.workers.dev/v1/dns-propagation",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "domain": "cloudflare.com",
+   "type": "A"
+  }
+ },
+ {
+  "id": "rdap-domain-info",
+  "name": "RDAP domain info",
+  "url": "https://domain-rdap-info.restockalarm.workers.dev/v1/domain",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "domain": "cloudflare.com"
+  }
+ },
+ {
+  "id": "security-headers",
+  "name": "Security headers",
+  "url": "https://domain-trust-report.restockalarm.workers.dev/v1/headers-security",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "domain": "cloudflare.com"
+  }
+ },
+ {
+  "id": "tech-detect",
+  "name": "Tech detection",
+  "url": "https://domain-trust-report.restockalarm.workers.dev/v1/tech-detect",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "domain": "vercel.com"
+  }
+ },
+ {
+  "id": "robots-sitemap-audit",
+  "name": "Robots/sitemap/llms.txt audit",
+  "url": "https://sitemap-robots-audit.restockalarm.workers.dev/v1/audit",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "domain": "cloudflare.com"
+  }
+ },
+ {
+  "id": "ai-crawl-readiness",
+  "name": "AI crawl readiness",
+  "url": "https://x402-seo-api.restockalarm.workers.dev/v1/ai-crawl-readiness",
+  "amount": "30000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "domain": "example.com"
+  }
+ },
+ {
+  "id": "serp-snippets",
+  "name": "SERP snippets",
+  "url": "https://x402-seo-api.restockalarm.workers.dev/v1/serp-snippets",
+  "amount": "20000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "keyword": "running shoes"
+  }
+ },
+ {
+  "id": "keyword-ideas",
+  "name": "Keyword ideas",
+  "url": "https://x402-seo-api.restockalarm.workers.dev/v1/keyword-ideas",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "keyword": "running shoes",
+   "hl": "en"
+  }
+ },
+ {
+  "id": "keyword-questions",
+  "name": "Questions for a keyword",
+  "url": "https://x402-seo-api.restockalarm.workers.dev/v1/questions",
+  "amount": "20000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "keyword": "running shoes",
+   "hl": "en"
+  }
+ },
+ {
+  "id": "shop-agent-ready",
+  "name": "Shop agent-ready score",
+  "url": "https://x402-shop-check.restockalarm.workers.dev/v1/agent-ready",
+  "amount": "50000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "url": "https://example.com/products/x"
+  }
+ },
+ {
+  "id": "package-audit-batch",
+  "name": "Package audit (batch)",
+  "url": "https://pkg-cve-check.restockalarm.workers.dev/v1/audit",
+  "amount": "20000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "ecosystem": "npm",
+   "packages": "lodash@4.17.20,express@4.18.2"
+  }
+ },
+ {
+  "id": "license-compliance",
+  "name": "License compliance",
+  "url": "https://pkg-cve-check.restockalarm.workers.dev/v1/license-compliance",
+  "amount": "20000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "ecosystem": "npm",
+   "name": "express"
+  }
+ },
+ {
+  "id": "url-metadata",
+  "name": "URL metadata",
+  "url": "https://url-meta.restockalarm.workers.dev/v1/meta",
+  "amount": "2000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "url": "https://github.com"
+  }
+ },
+ {
+  "id": "web-to-markdown",
+  "name": "Web to Markdown",
+  "url": "https://web-md.restockalarm.workers.dev/v1/markdown",
+  "amount": "3000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "url": "https://example.com"
+  }
+ },
+ {
+  "id": "ip-asn",
+  "name": "IP to ASN",
+  "url": "https://ip-asn-intel.restockalarm.workers.dev/v1/ip",
+  "amount": "10000",
+  "network": "eip155:8453",
+  "payTo": "0x7B97303d62517eA9E26D1E1b199Eac42a487F430",
+  "example_query": {
+   "ip": "1.1.1.1"
+  }
+ }
+]

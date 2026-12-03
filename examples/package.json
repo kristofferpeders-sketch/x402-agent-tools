@@ -1,0 +1,10 @@
+{
+ "name": "x402-agent-tools-example",
+ "private": true,
+ "type": "module",
+ "dependencies": {
+  "@x402/fetch": "^2.0.0",
+  "@x402/evm": "^2.0.0",
+  "viem": "^2.0.0"
+ }
+}
